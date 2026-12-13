@@ -2,6 +2,7 @@
 
 The entry is a single line of at most 160 characters: an exact USD
 number, then the positioning fact that makes shorts the crowded side.
+Revised after a first run to keep the call checkable in one read.
 """
 
 import os
